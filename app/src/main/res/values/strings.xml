@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Water Intake Tracker</string>
+    <string name="goal_default">Daily goal: 2000 ml</string>
+    <string name="progress_default">0 / 2000 ml</string>
+    <string name="goal_format">Daily goal: %1$d ml</string>
+    <string name="progress_format">%1$d / %2$d ml</string>
+    <string name="view_history">View History</string>
+    <string name="history_title">Water Intake History</string>
+</resources>
